@@ -1,0 +1,19 @@
+{
+  "Name": "Alex",
+  "RiskLevel": "Low",
+  "SocialScore": 100,
+  "FrequentWords": {
+    "riot": 1,
+    "war": 0,
+    "army": 1,
+    "bomb": 0,
+    "kill": 0,
+    "please": 1,
+    "thanks": 3,
+    "sorry": 0,
+    "hello": 0,
+    "good": 1
+  },
+  "Comment": "Background check",
+  "Platform": "Messenger"
+}

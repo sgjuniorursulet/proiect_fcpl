@@ -1,0 +1,5 @@
+please=10
+thanks=20
+sorry=10
+hello=5
+good=5

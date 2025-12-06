@@ -1,0 +1,19 @@
+{
+  "Name": "Cristina",
+  "RiskLevel": "Low",
+  "SocialScore": 100,
+  "FrequentWords": {
+    "riot": 0,
+    "war": 0,
+    "army": 0,
+    "bomb": 0,
+    "kill": 0,
+    "please": 0,
+    "thanks": 0,
+    "sorry": 0,
+    "hello": 0,
+    "good": 0
+  },
+  "Comment": "Background check",
+  "Platform": "Unknown"
+}

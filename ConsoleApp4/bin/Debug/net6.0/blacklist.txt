@@ -1,0 +1,5 @@
+riot=20
+war=40
+army=15
+bomb=50
+kill=50
